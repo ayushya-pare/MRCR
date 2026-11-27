@@ -1,0 +1,5 @@
+# Create the environment with Python 3.11.
+# vLLM's wheel includes CUDA-specific compiled components; its runtime must be
+# compatible with the NVIDIA driver on the allocated Marvin node.
+vllm==0.11.0
+evalscope==1.9.1
